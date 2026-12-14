@@ -9,6 +9,9 @@ public final class Move {
     private final int steps;
 
     public Move(char vehicleId, Direction direction, int steps) {
+        if (steps <= 0) {
+            throw new IllegalArgumentException("A lepesszamnak pozitiv egesz szamnak kell lennie.");
+        }
         this.vehicleId = Character.toUpperCase(vehicleId);
         this.direction = Objects.requireNonNull(direction, "Az irany nem lehet null.");
         this.steps = steps;
