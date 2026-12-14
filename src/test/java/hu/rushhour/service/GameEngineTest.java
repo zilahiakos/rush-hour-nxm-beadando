@@ -52,7 +52,7 @@ class GameEngineTest {
         assertFalse(engine.isValidMove(board, new Move('A', Direction.UP, 1)));
         assertFalse(engine.isValidMove(board, new Move('A', Direction.LEFT, 1)));
         assertFalse(engine.isValidMove(board, new Move('A', Direction.RIGHT, 5)));
-        assertFalse(engine.isValidMove(board, new Move('A', Direction.RIGHT, 0)));
+        assertFalse(engine.isValidMove(board, null));
         assertFalse(engine.isValidMove(board, new Move('Z', Direction.RIGHT, 1)));
         assertFalse(engine.isValidMove(null, new Move('A', Direction.RIGHT, 1)));
     }
