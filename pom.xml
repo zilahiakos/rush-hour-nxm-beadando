@@ -138,7 +138,6 @@
                     <excludes>
                         <exclude>**/Main.class</exclude>
                         <exclude>**/model/**</exclude>
-                        <exclude>**/ui/**</exclude>
                     </excludes>
                 </configuration>
                 <executions>
