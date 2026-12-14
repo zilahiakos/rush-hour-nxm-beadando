@@ -24,8 +24,9 @@ public final class Vehicle {
             @JsonProperty("col") int col,
             @JsonProperty("length") int length,
             @JsonProperty("orientation") Orientation orientation) {
-        if (length < 1) {
-            throw new IllegalArgumentException("A jarmu hosszanak legalabb 1-nek kell lennie.");
+    if (length < 2) {
+            throw new IllegalArgumentException("A jarmu hosszanak legalabb 2-nek kell lennie.");
+        }
         }
         this.id = Character.toUpperCase(id);
         this.row = row;
